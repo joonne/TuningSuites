@@ -1,0 +1,4 @@
+<Project>
+  <!-- Disable CompileLicxFiles - Mono's lc.exe can't handle DevExpress licenses -->
+  <Target Name="CompileLicxFiles" />
+</Project>

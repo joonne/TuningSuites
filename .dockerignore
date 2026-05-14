@@ -1,0 +1,8 @@
+.git
+**/bin/
+**/obj/
+build-output/
+CANUSBNative/bin/
+CANUSBNative/obj/
+CANUSBNative.Tests/bin/
+CANUSBNative.Tests/obj/

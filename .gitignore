@@ -236,3 +236,11 @@ pip-log.txt
 project.lock.json
 project.assets.json
 *.nuget.props
+
+# Local Linux/Mono build outputs and the build.sh-copied Trionic source tree
+Trionic/
+build-output/
+
+# Proprietary DLLs (DevExpress, Nevron, Office Interop) harvested from the
+# Wine install by docker/collect-gac-dlls.sh — reproducible, do not commit.
+docker/gac-libs/
