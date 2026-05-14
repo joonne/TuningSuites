@@ -9112,6 +9112,10 @@ TorqueCal.M_IgnInflTroqMap 8*/
             {
                 trionic7.setCANDevice(CANBusAdapter.J2534);
             }
+            else if (m_appSettings.AdapterType == EnumHelper.GetDescription(CANBusAdapter.CANUSB_NATIVE))
+            {
+                trionic7.setCANDevice(CANBusAdapter.CANUSB_NATIVE);
+            }
 
             if (!string.IsNullOrEmpty(m_appSettings.Adapter))
             {
